@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  resources :adminries
   # Devise routes for Admin
   devise_for :admins
 

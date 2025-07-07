@@ -1,0 +1,2 @@
+module AdminriesHelper
+end

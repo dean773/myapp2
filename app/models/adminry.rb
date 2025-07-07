@@ -1,0 +1,2 @@
+class Adminry < ApplicationRecord
+end
